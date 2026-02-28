@@ -1,0 +1,255 @@
+/* Botanica | Global Stylesheet
+    Design: Glassmorphism / Nature Aesthetic
+*/
+
+:root {
+    --primary-green: #1b4332;
+    --mid-green: #2d6a4f;
+    --accent-sage: #b7e4c7;
+    --glass: rgba(255, 255, 255, 0.12);
+    --glass-border: rgba(255, 255, 255, 0.25);
+    --text-light: #ffffff;
+    --text-dark: #1e293b;
+    --shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.25);
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text-dark);
+    background: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2071&auto=format&fit=crop') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+/* --- Global Background Layer --- */
+.background-overlay {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(14px) brightness(0.75);
+    background: rgba(20, 45, 34, 0.3);
+    z-index: -1;
+}
+
+/* --- Navigation --- */
+.glass-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--glass-border);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-weight: 800;
+    font-size: 1.6rem;
+    letter-spacing: -1px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent-sage);
+}
+
+/* --- Hero & Search UI --- */
+.search-focus-hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.hero-glass {
+    max-width: 750px;
+    width: 100%;
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    padding: 60px 40px;
+    border-radius: 40px;
+    box-shadow: var(--shadow);
+    color: white;
+    text-align: center;
+}
+
+.top-label {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    font-weight: 800;
+    color: var(--accent-sage);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hero-glass h1 {
+    font-size: 3.5rem;
+    margin: 0 0 15px 0;
+    font-weight: 800;
+}
+
+.highlight { color: var(--accent-sage); }
+
+.tagline {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+/* --- Search Components --- */
+.search-wrapper {
+    position: relative;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.search-input-container {
+    background: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 5px 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.search-icon { font-size: 1.2rem; margin-right: 10px; }
+
+#searchInput {
+    border: none;
+    padding: 18px 10px;
+    width: 100%;
+    outline: none;
+    font-size: 1.05rem;
+    font-family: inherit;
+}
+
+.search-results-list {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 20px;
+    max-height: 320px;
+    overflow-y: auto;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    display: none;
+    z-index: 2000;
+}
+
+.search-item {
+    padding: 15px 25px;
+    text-align: left;
+    color: var(--text-dark);
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-item:hover { background: #f0fdf4; padding-left: 35px; }
+.search-item strong { display: block; font-size: 1.1rem; color: var(--primary-green); }
+.search-item small { color: #666; font-style: italic; }
+
+/* --- Gallery Grid --- */
+#plant-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 35px;
+    padding: 40px 8%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.plant-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 22px;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.plant-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+}
+
+.card-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 22px;
+    margin-bottom: 15px;
+}
+
+.badge {
+    background: var(--mid-green);
+    color: white;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.plant-card h3 { margin: 15px 0 5px; color: var(--primary-green); font-size: 1.5rem; }
+.sci-name { font-style: italic; color: #64748b; margin-bottom: 20px; font-size: 0.95rem; }
+
+/* --- Buttons --- */
+.action-buttons { display: flex; gap: 10px; margin-top: auto; }
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.yt { background: #e63946; }
+.wiki { background: var(--mid-green); }
+.btn:hover { filter: brightness(1.15); transform: scale(1.02); }
+
+/* --- Footer --- */
+footer {
+    padding: 40px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .hero-glass h1 { font-size: 2.2rem; }
+    .glass-nav { padding: 15px 5%; width: 100%; }
+    .logo { font-size: 1.3rem; }
+    .nav-links a { margin-left: 15px; font-size: 0.8rem; }
+    #plant-container { padding: 40px 20px; }
+}

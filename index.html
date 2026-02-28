@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botanica | Search the Garden</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">Botanica</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="garden.html">Garden</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header class="search-focus-hero">
+        <div class="hero-glass">
+            <span class="top-label">Digital Botanic Explorer</span>
+            <h1>Digital <span class="highlight">Botanic</span></h1>
+            <p class="tagline">Search our curated collection of exotic and local flora.</p>
+            
+            <div class="search-wrapper">
+                <div class="search-input-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="searchInput" placeholder="Search by name (e.g. Aloe, Rose)..." autocomplete="off">
+                </div>
+                <div id="search-dropdown" class="search-results-list"></div>
+            </div>
+            
+            <div class="quick-links">
+                <p>Not sure what to look for? <a href="garden.html">Browse all plants →</a></p>
+            </div>
+        </div>
+    </header>
+
+    <footer>
+        <p>© 2026 Botanica Project • The Art of Nature</p>
+    </footer>
+
+    <script src="plant.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

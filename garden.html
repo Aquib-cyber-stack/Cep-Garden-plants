@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botanica | The Garden Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">Botanica</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="garden.html" class="active">Garden</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header style="padding-top: 120px; text-align: center; color: white;">
+        <div class="hero-card" style="background: none; box-shadow: none; backdrop-filter: none;">
+            <h1>The Full <span class="highlight">Garden</span></h1>
+            <p id="stats" style="color: var(--accent-sage); font-weight: 600;">Loading botanical data...</p>
+        </div>
+    </header>
+
+    <main id="plant-container">
+        </main>
+
+    <footer>
+        <p>© 2026 Botanica Project • The Art of Nature</p>
+    </footer>
+
+    <script src="plant.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
